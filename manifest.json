@@ -1,13 +1,9 @@
 {
   "manifest_version": 3,
-  "name": "New_Momentum",
+  "name": "Momentum Dashboard",
   "version": "1.1",
-  "description": "Dynamic focus, contextual audio, hydration tracking, social status, and market tickers.",
+  "description": "A new-tab productivity dashboard prototype with focus, hydration, and example widgets.",
   "chrome_url_overrides": {
     "newtab": "index.html"
-  },
-  "permissions": [
-    "storage",
-    "geolocation"
-  ]
+  }
 }

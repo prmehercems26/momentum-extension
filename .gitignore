@@ -1,0 +1,18 @@
+# Local secrets and configuration
+.env
+.env.*
+!.env.example
+
+# Dependencies, generated output, and logs
+node_modules/
+dist/
+coverage/
+*.log
+
+# Editor and operating-system files
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
